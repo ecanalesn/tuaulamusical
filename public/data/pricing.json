@@ -1,0 +1,109 @@
+[
+  {
+    "id": 1,
+    "name": "Piano",
+    "subtitle": "Desde iniciación · niños/as y adultos",
+    "price": 80,
+    "period": "4 horas/mes · 20€/hora",
+    "featured": true,
+    "link": "/piano",
+    "features": [
+      "Matrícula 15 €: incluye un libro de piano y un libro de iniciación al Lenguaje Musical",
+      {
+        "text": "Niños/as de 4 a 12 años: libro de piano y libro de Aprendiendo música con Allegretto",
+        "link": "/piano#clases-ninos"
+      },
+      "Clases individuales de Piano de una hora a la semana",
+      "Incluye iniciación al Lenguaje Musical",
+      "Desde nivel inicial hasta avanzado",
+      "Para niños/as, adolescentes o adultos",
+      {
+        "text": "Clases de refuerzo de Lenguaje Musical de Enseñanzas Profesionales disponibles",
+        "link": "/lenguaje-musical"
+      },
+      "Incluye Clavea, mi app de seguimiento de clases"
+    ],
+    "summary": [
+      "Clase individual de 1 hora a la semana, con iniciación al Lenguaje Musical",
+      "Matrícula 15 €: libro de piano y libro de iniciación al Lenguaje Musical",
+      {
+        "text": "Niños/as de 4 a 12 años: libro de piano y libro de Aprendiendo música con Allegretto",
+        "link": "/#aprendiendo-musica"
+      },
+      "Incluye Clavea, mi app de seguimiento de clases"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Preparación a las pruebas de acceso al Conservatorio",
+    "subtitle": "Enseñanzas Básicas y Profesionales",
+    "price": 120,
+    "period": "6 horas/mes · 20€/hora",
+    "featured": false,
+    "badge": "100 % de aprobados",
+    "link": "/pruebas-acceso-conservatorio-profesional",
+    "features": [
+      "Matrícula: 20€ (Básicas) / 35€ (Profesionales), incluye uno o dos libros físicos propios según la preparación",
+      "Clases individuales de la preparación elegida de una hora y media a la semana",
+      "También en 4 horas/mes: 80 €/mes",
+      "Opciones: pruebas de acceso a Enseñanzas Básicas de cualquier especialidad instrumental, pruebas de acceso a 3.º de Enseñanzas Básicas de Educación Vocal o pruebas de acceso a Enseñanzas Profesionales de Canto o Piano",
+      "Recomendable para niños/as de 8 a 16 años",
+      "Acceso a la plataforma con dos libros online gratuitos (2.º y 3.er mes)",
+      "Incluye Clavea, mi app de seguimiento de clases"
+    ],
+    "summary": [
+      "Clase individual de 1 h 30 min a la semana",
+      "Matrícula 20 € (Básicas) / 35 € (Profesionales), con libros propios",
+      "Básicas: cualquier instrumento o Educación Vocal. Profesionales: Canto o Piano",
+      "Incluye Clavea (app de seguimiento) y libros online"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Preparación a las pruebas de acceso al Conservatorio",
+    "subtitle": "Enseñanzas Superiores, EVAU o Bachillerato de Artes",
+    "price": 150,
+    "period": "6 horas/mes · 25€/hora",
+    "featured": false,
+    "showOnHome": false,
+    "link": "/pruebas-acceso-conservatorio-superior",
+    "features": [
+      "Matrícula 35€: incluye dos libros físicos propios (Preparación a las pruebas y Escalas de Hanon), así como el repertorio elegido",
+      "Clases individuales de la preparación elegida de una hora y media a la semana",
+      "También en 4 horas/mes: 100 €/mes",
+      "Para adolescentes y adultos",
+      "Clases de refuerzo de Análisis Musical de 1.º y 2.º de Enseñanzas Superiores disponibles",
+      {
+        "text": "Clases de Bachillerato de Artes disponibles: Lenguaje y Práctica Musical, Análisis Musical, Coro y Técnica Vocal",
+        "link": "/bachillerato-artes-evau"
+      },
+      "Incluye Clavea, mi app de seguimiento de clases"
+    ],
+    "summary": [
+      "Clase individual de 1 h 30 min a la semana",
+      "Matrícula 35 €: dos libros propios y el repertorio elegido",
+      {
+        "text": "También refuerzo de Análisis Musical y Bachillerato de Artes",
+        "link": "/bachillerato-artes-evau"
+      },
+      "Incluye Clavea, mi app de seguimiento de clases"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Refuerzo de Lenguaje Musical",
+    "listed": false,
+    "price": 80,
+    "period": "4 horas/mes · 20€/hora",
+    "additionalOption": "Opción 6 horas: 120€/mes",
+    "featured": false,
+    "link": "/lenguaje-musical",
+    "features": [
+      "Matrícula 20€: incluye dos libros físicos propios",
+      "Clases individuales de Lenguaje Musical de una hora a la semana",
+      "Para Enseñanzas Básicas y Profesionales",
+      "Acceso a la plataforma con dos libros online gratuitos (2.º y 3.er mes)",
+      "Incluye Clavea, mi app de seguimiento de clases"
+    ]
+  }
+]
