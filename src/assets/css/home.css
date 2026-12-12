@@ -1610,14 +1610,15 @@
 }
 
 /* Móvil: con columnas estrechas, el texto justificado abre huecos grandes entre palabras.
-   Partir palabras con guion (la web está en español: lang="es") lo evita */
+   Se alinea a la izquierda y sin partir palabras con guion */
 @media (max-width: 600px) {
   .aula-description p,
   .allegretto-text,
   .hero-services,
   .hero-result {
-    -webkit-hyphens: auto;
-    hyphens: auto;
+    text-align: left;
+    -webkit-hyphens: none;
+    hyphens: none;
   }
 }
 
