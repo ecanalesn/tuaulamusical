@@ -49,17 +49,8 @@ Todos llevan `origin` (la página). Detalle en [plan-medicion.md](plan-medicion.
 
 Monté el asistente con Claude Code en VS Code. Le encargué integrar un primer borrador (función, componente y prompt) en la web real, y después fui revisando cada cambio, probándolo en local con `netlify dev` y pidiéndole correcciones.
 
-**Lo que salió al revisar el código generado:**
-- El prompt contradecía la web: ofrecía clases de canto y online, cuando las clases son solo presenciales, y no mencionaba las pruebas de acceso, que son la oferta principal.
-- El chat se solapaba con el botón de WhatsApp. Al final lo sustituí, dejando WhatsApp como acceso directo en la cabecera del chat.
-- Los precios estaban escritos a mano en el prompt. Ahora se leen de los mismos JSON que la web, para que nunca se queden desactualizados.
-- El número de WhatsApp y el tracking estaban duplicados. Ahora reutilizan `whatsapp.js` y `track.js`, que respeta el consentimiento de cookies.
-- El título del chat no se veía porque el CSS global de la web pinta todos los `span` de gris.
+Al revisar el código generado salieron varios fallos. El prompt contradecía la web: ofrecía clases de canto y online, cuando las clases son solo presenciales, y no mencionaba las pruebas de acceso, que son la oferta principal. El chat se solapaba con el botón de WhatsApp, así que lo sustituí y dejé WhatsApp como acceso directo en la cabecera del chat. Los precios estaban escritos a mano en el prompt y ahora se leen de los mismos JSON que la web, para que nunca se queden desactualizados. El número de WhatsApp y el tracking estaban duplicados y ahora reutilizan los de la web, que respetan el consentimiento de cookies. Y el título del chat no se veía porque el CSS global pinta todos los textos de gris.
 
-**Lo que ajusté probando con preguntas reales:**
-- Nombrar a la profesora como mucho una vez por respuesta, sin frases de relleno.
-- Hablar siempre en singular (es un proyecto personal) y no usar "academia", sino "aula".
-- Dar los horarios disponibles concretos y no solo el horario general.
-- Responder con un texto fijo, sin ofrecer WhatsApp, a quien busca trabajo o quiere enviar su currículum.
+Probando con preguntas reales ajusté el tono: que nombre a la profesora como mucho una vez por respuesta y sin frases de relleno, que hable siempre en singular porque es un proyecto personal, que diga "aula" y no "academia", que dé los horarios disponibles concretos y que responda con un texto fijo, sin ofrecer WhatsApp, a quien busca trabajo o quiere enviar su currículum.
 
-**Pruebas:** la función se probó primero con Gemini simulado (respuesta normal, sin clave, cuota agotada y peticiones no válidas) y después con la API real. La clave es de un proyecto sin facturación, así que el asistente no puede generar ningún coste.
+La función se probó primero con Gemini simulado (respuesta normal, sin clave, cuota agotada y peticiones no válidas) y después con la API real. La clave es de un proyecto sin facturación, así que el asistente no puede generar ningún coste.
