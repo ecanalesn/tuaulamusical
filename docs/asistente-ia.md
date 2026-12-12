@@ -35,7 +35,7 @@ Todos llevan `origin` (la página). Detalle en [plan-medicion.md](plan-medicion.
 
 - **Datos personales:** el asistente no pide nombre, teléfono ni email, y avisa de que no se escriban. El contacto se recoge en WhatsApp, fuera del modelo. La cuota gratuita de Gemini puede usar las conversaciones para mejorar el producto, así que por el chat no pasa nada sensible.
 - **Control de uso:** máximo 10 preguntas por conversación, 500 caracteres por mensaje, 400 tokens por respuesta y solo los últimos 10 mensajes viajan al modelo.
-- **Sin inventar:** el prompt limita las respuestas a la información del aula (clases solo individuales y presenciales en Córdoba) y deriva a WhatsApp ante cualquier duda.
+- **Respuestas fiables:** el asistente responde solo con la información del aula y de la web (por ejemplo, que las clases son individuales y presenciales en Córdoba). Si no sabe algo, no lo supone: ofrece WhatsApp.
 - **Errores:** si falta la clave, la API falla o se supera la cuota, el usuario recibe el botón de WhatsApp en lugar de un error.
 
 ## Puesta en marcha
